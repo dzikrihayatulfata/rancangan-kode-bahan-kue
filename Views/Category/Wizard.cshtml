@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "Wizard Susun Kategori Bertingkat";
+}
+
+<link rel="stylesheet" href="~/css/wizard-kategori.css" asp-append-version="true" />
+
+<div class="wizard-container">
+    <div class="header-section">
+        <h1 class="wizard-title">Susun Kategori & Produk Bahan Kue Bertingkat</h1>
+        <p class="wizard-desc">
+            Sistem penginputan dinamis menggunakan struktur data Pohon (Tree). <br />
+            Ketik nama kategori utama, tentukan cabangnya, dan masukkan harga jual jika cabangnya sudah mencapai produk akhir.
+        </p>
+    </div>
+    <div id="reminder-panel" style="margin-bottom:16px;"></div>
+    <div id="wizard"></div>
+    
+    <div id="hasil-tree" style="margin-top: 20px;"></div>
+    <textarea id="hasil-json" class="json-textarea" readonly style="display: none;"></textarea>
+
+    <div id="toolbar">
+        <button class="btn btn-secondary" onclick="WizardApp.resetSemua()">Ulangi Dari Awal</button>
+    </div>
+</div>
+
+<script src="~/js/wizard-kategori.js" asp-append-version="true"></script>
