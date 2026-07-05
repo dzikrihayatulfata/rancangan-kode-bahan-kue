@@ -193,3 +193,4 @@ D:\c#\WebApplication1\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\c#\WebApplication1\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 D:\c#\WebApplication1\obj\Debug\net10.0\WebApplication1.MvcApplicationPartsAssemblyInfo.cs
 D:\c#\WebApplication1\obj\Debug\net10.0\compressed\mljs24cwk3-{0}-geqyz0azlr-geqyz0azlr.gz
+D:\c#\WebApplication1\obj\Debug\net10.0\WebApplication1.sourcelink.json
